@@ -8,7 +8,7 @@ set -Eeuo pipefail
 # - Creates a desktop file in ~/.local/share/applications
 # No sudo required. This script operates entirely within $HOME.
 #
-# Copyright 2025 AppImage Manager Contributors
+# Copyright 2025 Mike Crowe (drmikecrowe)
 #
 # Licensed under the Apache License, Version 2.0 (the "License");
 # you may not use this file except in compliance with the License.
@@ -36,7 +36,7 @@ META_VALUE="appimage-manager"
 
 usage() {
   cat <<EOF
-AppImage Manager v${VERSION}
+AppImage Extract Installer v${VERSION}
 
 Usage:
   $0 install <path-to.AppImage> [--name NAME] [--exec-args "ARGS"]

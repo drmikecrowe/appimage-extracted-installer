@@ -1,4 +1,4 @@
-# AppImage Manager
+# AppImage Extract Installer
 
 A robust, per-user AppImage manager for Arch/Manjaro Linux that handles installation, extraction, and updates with a focus on idempotency and reliability.
 
@@ -61,6 +61,16 @@ After installation, your file structure will look like:
 
 ~/.local/share/applications/cursor.desktop  # System desktop entry
 ~/.local/share/icons/hicolor/256x256/apps/cursor.png  # System icon
+```
+
+## Installation
+
+Clone the repository and make the script executable:
+
+```bash
+git clone https://github.com/drmikecrowe/appimage-extract-installer.git
+cd appimage-extract-installer
+chmod +x appimage-manager.sh
 ```
 
 ## Prerequisites
@@ -178,5 +188,5 @@ Contributions are welcome! Please feel free to submit issues, feature requests, 
 
 This project is licensed under the Apache License 2.0. See the [LICENSE](LICENSE) file for details.
 
-Copyright 2025 AppImage Manager Contributors
+Copyright 2025 Mike Crowe (drmikecrowe)
 
